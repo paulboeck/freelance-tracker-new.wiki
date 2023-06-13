@@ -1,5 +1,15 @@
 # Welcome to the freelance-tracker-new wiki!
 
+## Architecture
+* Security
+    * Use Amazon Cognito
+    * Use API Gateway w/ throttling
+* S3 for static content
+    * Are there rate limiting concerns here
+    * Can that content be cached or do we need CDN for that
+* Lambda for REST services
+* DynamoDB for persistence
+
 ## User Stories
 * Log in/out
 * Dashboard of recent clients, projects, and invoices
